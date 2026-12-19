@@ -1,7 +1,7 @@
-📈 Rapport quotidien - 2026-12-18
+📈 Rapport quotidien - 2026-12-19
 -----------------------------
-printstream : min €59.91 / max €66.06 / moyenne €64.36
-cobalt : min €77.-- / max €80.81 / moyenne €79.02
-hypnotic : min €133.93 / max €134.-- / moyenne €133.95
-kumicho : min €67.70 / max €69.-- / moyenne €68.35
-blaze : min €588.34 / max €598.-- / moyenne €590.75
+printstream : min €65.74 / max €65.86 / moyenne €65.81
+cobalt : min €79.99 / max €82.-- / moyenne €81.67
+hypnotic : min €134.-- / max €142.41 / moyenne €141.01
+kumicho : min €69.-- / max €75.99 / moyenne €73.62
+blaze : min €591.42 / max €598.-- / moyenne €594.71
